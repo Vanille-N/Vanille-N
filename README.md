@@ -1,8 +1,8 @@
-# <b>Cesium Atom</b>
+# <b>Tiny Squirrels</b>
 
-[![](https://imgs.xkcd.com/comics/cesium_atom.png)](https://xkcd.com/3329)
+[![](https://imgs.xkcd.com/comics/tiny_squirrels.png)](https://xkcd.com/3330)
 
-<i>xkcd store newsWe&#39;ve all chipped in to buy the retiring committee chair a gold-plated cesium atom.</i>
+<i>xkcd store newsIt&#39;s actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it&#39;s hard to get the equations to cancel out and produce the observed small number.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3329">
-    https://xkcd.com/3329
+  <a href="https://xkcd.com/3330">
+    https://xkcd.com/3330
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3329">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3330">
     Explain xkcd
   </a>
 </div>
