@@ -1,8 +1,8 @@
-# <b>Home Advice</b>
+# <b>Dark Water</b>
 
-[![](https://imgs.xkcd.com/comics/home_advice.png)](https://xkcd.com/3331)
+[![](https://imgs.xkcd.com/comics/dark_water.png)](https://xkcd.com/3332)
 
-<i>xkcd store news&#39;Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.&#39;</i>
+<i>xkcd store newsThe universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that&#39;s water is much larger than the fraction of your body that&#39;s dark matter.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3331">
-    https://xkcd.com/3331
+  <a href="https://xkcd.com/3332">
+    https://xkcd.com/3332
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3331">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3332">
     Explain xkcd
   </a>
 </div>
