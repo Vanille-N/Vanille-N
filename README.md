@@ -1,8 +1,8 @@
-# <b>Canal Construction</b>
+# <b>Metacleaner</b>
 
-[![](https://imgs.xkcd.com/comics/canal_construction.png)](https://xkcd.com/3333)
+[![](https://imgs.xkcd.com/comics/metacleaner.png)](https://xkcd.com/3334)
 
-<i>xkcd store newsIt was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.</i>
+<i>xkcd store newsUPDATE: I&#39;m reading the metacleaner&#39;s maintenance manual and I&#39;ve learned something very upsetting.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3333">
-    https://xkcd.com/3333
+  <a href="https://xkcd.com/3334">
+    https://xkcd.com/3334
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3333">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3334">
     Explain xkcd
   </a>
 </div>
