@@ -1,8 +1,8 @@
-# <b>Restrictions</b>
+# <b>Bank Exchange</b>
 
-[![](https://imgs.xkcd.com/comics/restrictions.png)](https://xkcd.com/3335)
+[![](https://imgs.xkcd.com/comics/bank_exchange.png)](https://xkcd.com/3336)
 
-<i>xkcd store newsMaking them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.</i>
+<i>xkcd store newsSadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3335">
-    https://xkcd.com/3335
+  <a href="https://xkcd.com/3336">
+    https://xkcd.com/3336
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3335">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3336">
     Explain xkcd
   </a>
 </div>
