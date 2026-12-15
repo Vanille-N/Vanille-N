@@ -1,8 +1,8 @@
-# <b>Bank Exchange</b>
+# <b>Helicopter Tree Trimming</b>
 
-[![](https://imgs.xkcd.com/comics/bank_exchange.png)](https://xkcd.com/3336)
+[![](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)](https://xkcd.com/3337)
 
-<i>xkcd store newsSadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.</i>
+<i>xkcd store newsWhile &#39;laser eye surgery&#39; was at one time a contender for the title, &#39;helicopter eye surgery&#39; never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3336">
-    https://xkcd.com/3336
+  <a href="https://xkcd.com/3337">
+    https://xkcd.com/3337
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3336">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3337">
     Explain xkcd
   </a>
 </div>
