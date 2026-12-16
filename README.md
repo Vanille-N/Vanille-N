@@ -2,7 +2,7 @@
 
 [![](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)](https://xkcd.com/3337)
 
-<i>xkcd store newsWhile &#39;laser eye surgery&#39; was at one time a contender for the title, &#39;helicopter eye surgery&#39; never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.</i>
+<i>While &#39;laser eye surgery&#39; was at one time a contender for the title, &#39;helicopter eye surgery&#39; never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.</i>
 
 <div align="right">
   Fetched directly from
