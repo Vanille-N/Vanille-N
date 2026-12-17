@@ -1,8 +1,8 @@
-# <b>Helicopter Tree Trimming</b>
+# <b>Internet Friends</b>
 
-[![](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)](https://xkcd.com/3337)
+[![](https://imgs.xkcd.com/comics/internet_friends.png)](https://xkcd.com/3338)
 
-<i>While &#39;laser eye surgery&#39; was at one time a contender for the title, &#39;helicopter eye surgery&#39; never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.</i>
+<i>Hello, internet friends.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3337">
-    https://xkcd.com/3337
+  <a href="https://xkcd.com/3338">
+    https://xkcd.com/3338
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3337">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3338">
     Explain xkcd
   </a>
 </div>
