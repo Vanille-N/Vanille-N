@@ -1,8 +1,8 @@
-# <b>Internet Friends</b>
+# <b>Monthly</b>
 
-[![](https://imgs.xkcd.com/comics/internet_friends.png)](https://xkcd.com/3338)
+[![](https://imgs.xkcd.com/comics/monthly.png)](https://xkcd.com/3339)
 
-<i>Hello, internet friends.</i>
+<i>I don&#39;t see why they say to do a test restore from backup so often. A lot of the time it doesn&#39;t work and we lose everything!</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3338">
-    https://xkcd.com/3338
+  <a href="https://xkcd.com/3339">
+    https://xkcd.com/3339
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3338">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3339">
     Explain xkcd
   </a>
 </div>
