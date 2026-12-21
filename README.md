@@ -1,8 +1,8 @@
-# <b>Monthly</b>
+# <b>Landing Rockets</b>
 
-[![](https://imgs.xkcd.com/comics/monthly.png)](https://xkcd.com/3339)
+[![](https://imgs.xkcd.com/comics/landing_rockets.png)](https://xkcd.com/3340)
 
-<i>I don&#39;t see why they say to do a test restore from backup so often. A lot of the time it doesn&#39;t work and we lose everything!</i>
+<i>It&#39;s just that it&#39;s not on the aerospace licensing exam for Earth, so we never had to learn it.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3339">
-    https://xkcd.com/3339
+  <a href="https://xkcd.com/3340">
+    https://xkcd.com/3340
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3339">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3340">
     Explain xkcd
   </a>
 </div>
