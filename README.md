@@ -1,8 +1,8 @@
-# <b>Landing Rockets</b>
+# <b>Observatory</b>
 
-[![](https://imgs.xkcd.com/comics/landing_rockets.png)](https://xkcd.com/3340)
+[![](https://imgs.xkcd.com/comics/observatory.png)](https://xkcd.com/3341)
 
-<i>It&#39;s just that it&#39;s not on the aerospace licensing exam for Earth, so we never had to learn it.</i>
+<i>And we keep having to swivel the telescope to avoid the sun. I&#39;m gonna try to switch to the shift with lots of little stars instead of one big one.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3340">
-    https://xkcd.com/3340
+  <a href="https://xkcd.com/3341">
+    https://xkcd.com/3341
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3340">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3341">
     Explain xkcd
   </a>
 </div>
