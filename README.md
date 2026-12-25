@@ -1,8 +1,8 @@
-# <b>Observatory</b>
+# <b>Triple Slit Experiment</b>
 
-[![](https://imgs.xkcd.com/comics/observatory.png)](https://xkcd.com/3341)
+[![](https://imgs.xkcd.com/comics/triple_slit_experiment.png)](https://xkcd.com/3342)
 
-<i>And we keep having to swivel the telescope to avoid the sun. I&#39;m gonna try to switch to the shift with lots of little stars instead of one big one.</i>
+<i>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3341">
-    https://xkcd.com/3341
+  <a href="https://xkcd.com/3342">
+    https://xkcd.com/3342
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3341">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3342">
     Explain xkcd
   </a>
 </div>
