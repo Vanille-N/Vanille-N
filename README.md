@@ -1,8 +1,8 @@
-# <b>Triple Slit Experiment</b>
+# <b>Leap Seconds</b>
 
-[![](https://imgs.xkcd.com/comics/triple_slit_experiment.png)](https://xkcd.com/3342)
+[![](https://imgs.xkcd.com/comics/leap_seconds.png)](https://xkcd.com/3343)
 
-<i>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</i>
+<i>Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we&#39;ll be back on schedule.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3342">
-    https://xkcd.com/3342
+  <a href="https://xkcd.com/3343">
+    https://xkcd.com/3343
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3342">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3343">
     Explain xkcd
   </a>
 </div>
