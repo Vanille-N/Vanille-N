@@ -1,8 +1,8 @@
-# <b>Leap Seconds</b>
+# <b>Full Control</b>
 
-[![](https://imgs.xkcd.com/comics/leap_seconds.png)](https://xkcd.com/3343)
+[![](https://imgs.xkcd.com/comics/full_control.png)](https://xkcd.com/3344)
 
-<i>Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we&#39;ll be back on schedule.</i>
+<i>Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3343">
-    https://xkcd.com/3343
+  <a href="https://xkcd.com/3344">
+    https://xkcd.com/3344
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3343">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3344">
     Explain xkcd
   </a>
 </div>
