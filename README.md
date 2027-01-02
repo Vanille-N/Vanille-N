@@ -1,8 +1,8 @@
-# <b>Full Control</b>
+# <b>Cover</b>
 
-[![](https://imgs.xkcd.com/comics/full_control.png)](https://xkcd.com/3344)
+[![](https://imgs.xkcd.com/comics/cover.png)](https://xkcd.com/3345)
 
-<i>Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.</i>
+<i>You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.</i>
 
 <div align="right">
   Fetched directly from
@@ -16,13 +16,13 @@
 </div>
 <div align="right">
   Permalink to this comic:
-  <a href="https://xkcd.com/3344">
-    https://xkcd.com/3344
+  <a href="https://xkcd.com/3345">
+    https://xkcd.com/3345
   </a>
 </div>
 <div align="right">
   Need an explanation ?
-  <a href="https://www.explainxkcd.com/wiki/index.php/3344">
+  <a href="https://www.explainxkcd.com/wiki/index.php/3345">
     Explain xkcd
   </a>
 </div>
